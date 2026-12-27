@@ -1904,24 +1904,47 @@ function renderCFRatingChart(contests) {
 // ════════════════════════════════════════════════════
 const SNIPPETS = {
   fastio: {
-    desc: 'Template C++ chuẩn thi đấu với Fast I/O và tối ưu tốc độ',
+    desc: 'Template C++ VOI / Competitive Programming cá nhân (Fast I/O, File I/O, Macros)',
     code: `#include <bits/stdc++.h>
 using namespace std;
 
-#define fast_io ios_base::sync_with_stdio(false); cin.tie(NULL);
-#define ll long long
-#define all(v) (v).begin(), (v).end()
+                 /// nmk will win voi
+
+ /* pls debug */
+
+#define fastio ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL);
+#define endl "\\n"
+
+#define int long long
+#define pii pair<int, int>
+#define vi vector<int>
+#define vpii vector<pii>
+
+#define FOR(i, a, b) for(int i = a; i < b; i++)
+#define all(x) (x).begin(), (x).end()
+#define pb push_back
+#define fi first
+#define se second
+
+const int INF = 1e18;
 const int MOD = 1e9 + 7;
+const int MAXN = 1e5 + 5;
+
+#define file(nmk) freopen(#nmk ".inp", "r", stdin);freopen(#nmk ".out", "w", stdout);
 
 void solve() {
     // Viết lời giải thuật toán ở đây
 }
 
-int main() {
-    fast_io;
+signed main() {
+    fastio;
+    // file(task);
+
     int t = 1;
-    cin >> t;
-    while (t--) solve();
+    // cin >> t;
+    while (t--) {
+        solve();
+    }
     return 0;
 }`
   },
